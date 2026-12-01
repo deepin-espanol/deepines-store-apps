@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="324"
+   height="234"
+   version="1.1"
+   id="svg4"
+   sodipodi:docname="heronite.svg"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.4809174"
+     inkscape:cx="127.77531"
+     inkscape:cy="125.15532"
+     inkscape:window-width="1920"
+     inkscape:window-height="1020"
+     inkscape:window-x="0"
+     inkscape:window-y="20"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg4" />
+  <defs
+     id="defs2">
+    <linearGradient
+       id="a">
+      <stop
+         offset="0"
+         style="stop-color:#513950;stop-opacity:1"
+         id="stop1" />
+      <stop
+         offset="1"
+         style="stop-color:#1f151e;stop-opacity:1"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       xlink:href="#a"
+       id="b"
+       x1="100.97251"
+       x2="101.51562"
+       y1="-9.2271233"
+       y2="132.97357"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <path
+     d="M200-10.72v144.44H0V-10.72h76.08z"
+     style="fill:url(#b);fill-opacity:1;stroke:none;stroke-width:2.14905;stroke-miterlimit:4;stroke-dasharray:none"
+     transform="translate(0 17.37)scale(1.62)"
+     id="path2" />
+  <g
+     fill="none"
+     fill-rule="evenodd"
+     transform="matrix(0.9715406,0,0,0.96865194,-247.998,-151.55618)"
+     id="g4">
+    <path
+       fill="#ecedf2"
+       d="m 88.98,107.87 c 0,0.65 -0.05,1.23 0,1.79 0.19,1.73 -1.64,3.58 -3.59,3.54 -6.46,-0.12 -12.93,-0.06 -19.4,-0.04 -3.36,0.01 -5.6,-1.65 -7.23,-4.35 -1.47,-2.44 -3.03,-4.83 -4.5,-7.26 -0.87,-1.43 -1.95,-2.77 -2.22,-4.49 -0.05,-0.36 -0.12,-0.72 -0.12,-1.08 V 16.12 a 6.1,6.1 0 0 1 5.03,-5.9 q 1.03,-0.18 2.07,-0.18 h 25.53 c 2.35,0 3.74,0.98 4.32,3.05 q 0.12,0.5 0.1,1 c 0,9.32 0.03,18.64 -0.02,27.95 a 3.05,3.05 0 0 0 3.08,3.1 q 7.87,0.03 15.73,0 c 1.96,-0.01 3.29,-1.26 3.27,-3.25 -0.06,-9.23 -0.01,-18.46 -0.03,-27.7 q -0.02,-2.75 2.46,-3.84 c 0.6,-0.26 1.36,-0.3 2.04,-0.3 8.71,-0.02 17.42,-0.06 26.14,0 3.78,0.04 6.43,2.51 6.43,6.34 l 0.02,79 a 9,9 0 0 1 -1.54,4.86 c -1.9,2.97 -3.69,6 -5.57,8.99 -1.57,2.46 -3.77,3.93 -6.86,3.92 -6.55,-0.01 -13.11,-0.07 -19.66,0.04 -1.68,0.02 -3.51,-1.7 -3.48,-3.4 0.08,-3.86 0.03,-7.72 0.03,-11.59 v -17.8 q 0.01,-2.9 -2.96,-2.88 c -5.39,0 -10.78,0.06 -16.17,-0.04 a 2.94,2.94 0 0 0 -2.94,2.86 c 0.07,9.14 0.04,18.29 0.04,27.52 m -21,-80.72 v 0.78 C 67.81,27.98 67.75,28 67.69,28 h -3.67 c -2.31,0 -2.31,0 -2.31,2.28 0,2.5 0,2.5 2.6,2.5 H 68 v 4.74 c 0,1 0.35,1.3 1.38,1.3 q 1.09,0.03 2.18,0 c 0.98,0 1.3,-0.3 1.32,-1.27 v -4.76 h 4.93 c 0.95,0 1.32,-0.37 1.35,-1.29 q 0.02,-0.97 0,-1.96 c 0,-1.27 -0.27,-1.53 -1.6,-1.53 h -4.69 v -4.84 c 0,-0.98 -0.33,-1.29 -1.3,-1.3 Q 70.4,21.84 69.22,21.86 c -0.85,0.01 -1.22,0.37 -1.23,1.2 z m 66.49,0.98 c -1.45,0.78 -1.92,3.1 -0.83,4.11 1.18,1.1 3.2,1 4.24,-0.2 0.8,-0.93 0.58,-3.02 -0.41,-3.59 -0.9,-0.5 -1.84,-0.83 -3,-0.32 m -12.88,4.05 c 1.15,0.96 2.52,1.05 3.57,0.23 a 2.5,2.5 0 0 0 0.62,-3.22 2.7,2.7 0 0 0 -3.7,-0.9 c -1.3,0.8 -1.54,2.38 -0.49,3.9 m 5.53,3.38 c -0.27,1.05 -0.08,1.97 0.8,2.68 a 2.7,2.7 0 0 0 3.84,-0.46 2.55,2.55 0 0 0 -0.79,-3.63 c -1.42,-0.83 -3.06,-0.27 -3.85,1.41 m 5.02,-11.63 q -0.07,-0.25 -0.17,-0.48 a 2.6,2.6 0 0 0 -2.9,-1.38 2.5,2.5 0 0 0 -2.07,2.42 2.5,2.5 0 0 0 1.96,2.5 2.56,2.56 0 0 0 3.17,-3.05"
+       style="stroke-width:0.172625"
+       transform="matrix(1.62,0,0,1.62,260,177.44)"
+       id="path3" />
+    <path
+       fill="#474b51"
+       d="m 68.1,27.07 v -4 c 0.02,-0.84 0.4,-1.2 1.27,-1.21 h 2.43 c 1,0.02 1.33,0.33 1.34,1.3 v 4.85 H 78 c 1.37,0 1.64,0.26 1.65,1.53 v 1.96 c -0.04,0.93 -0.42,1.28 -1.4,1.29 h -5.09 v 4.76 c -0.02,0.96 -0.35,1.27 -1.36,1.28 h -2.25 c -1.07,0 -1.42,-0.32 -1.43,-1.31 v -4.73 h -3.79 c -2.69,0 -2.69,0 -2.69,-2.5 0,-2.3 0,-2.29 2.4,-2.28 h 3.78 c 0.06,0 0.11,-0.03 0.3,-0.08 z"
+       style="stroke-width:0.175373"
+       transform="matrix(1.62,0,0,1.62,260,177.44)"
+       id="path4" />
+    <ellipse
+       cx="479.87"
+       cy="226.87"
+       rx="4.4499998"
+       ry="4.4200001"
+       style="fill:#ff0000;stroke:none;stroke-width:12.6754;paint-order:stroke markers fill"
+       id="ellipse4" />
+  </g>
+</svg>
