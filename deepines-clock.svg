@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="234" viewBox="0 0 324 234">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f3b63"/>
+      <stop offset="1" stop-color="#0b1a30"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="324" height="234" fill="url(#bg)"/>
+  <rect width="324" height="234" fill="url(#glow)"/>
+  <g transform="translate(87.00,42.00) scale(1.1719)">
+  <defs>
+    <linearGradient id="i-face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e6ebf2"/>
+    </linearGradient>
+    <linearGradient id="i-ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2ca7f8"/>
+      <stop offset="1" stop-color="#0d6fd6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="56" fill="url(#i-ring)"/>
+  <circle cx="64" cy="64" r="46" fill="url(#i-face)"/>
+  <g stroke="#5b6a7d" stroke-width="3" stroke-linecap="round">
+    <line x1="64" y1="23" x2="64" y2="30"/>
+    <line x1="64" y1="98" x2="64" y2="105"/>
+    <line x1="23" y1="64" x2="30" y2="64"/>
+    <line x1="98" y1="64" x2="105" y2="64"/>
+  </g>
+  <line x1="64" y1="64" x2="64" y2="36" stroke="#26303d" stroke-width="5" stroke-linecap="round"/>
+  <line x1="64" y1="64" x2="84" y2="74" stroke="#26303d" stroke-width="5" stroke-linecap="round"/>
+  <line x1="64" y1="64" x2="46" y2="88" stroke="#f0473e" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="5" fill="#f0473e"/>
+  </g>
+</svg>
